@@ -125,22 +125,3 @@ See the comment blocks at the bottom of `auth-security.js` and
   next to the player on the watch page; `roomId` can just be the video ID
   so everyone watching the same video's page with the same link joins the
   same call.
-
-## Suggested build order given a 7-day deadline
-
-1. Video player (self-contained, no backend)
-2. Theme + OTP
-3. Comments
-4. Downloads
-5. Subscription/Razorpay
-6. Watch party (hardest — start it with 2+ days left, not on the last day)
-
-## Demo notes
-
-- Razorpay test card: `4111 1111 1111 1111`, any future expiry, any CVV.
-- Translate uses the free public LibreTranslate instance — it can be slow
-  or rate-limited; if it flakes during your demo, mention you'd self-host
-  it in production.
-- Watch party uses PeerJS's free public broker + mesh calling — fine for a
-  demo with 2-4 people in the same room; don't try to demo it with 10+
-  participants.
